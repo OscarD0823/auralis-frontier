@@ -1,6 +1,6 @@
 {
   "name": "auralis-frontier",
-  "version": "0.14.0",
+  "version": "0.14.1",
   "private": true,
   "type": "module",
   "description": "Juego de estrategia original de Auralis para web, PC y móvil",
@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "node scripts/serve.mjs",
     "test": "node --test tests/*.test.mjs",
-    "desktop:build": "electron-builder --win nsis --x64",
+    "desktop:build": "electron-builder --win nsis --x64 --publish never",
     "android:sync": "cap sync android"
   },
   "dependencies": {
@@ -21,8 +21,20 @@
     "three": "0.186.1"
   },
   "devDependencies": {
-    "@capacitor/cli": "8.5.3",
-    "electron": "44.7.0",
-    "electron-builder": "26.15.3"
+    "@capacitor/cli": "8.7.1",
+    "electron": "44.13.3",
+    "electron-builder": "26.18.0"
+  },
+  "overrides": {
+    "glob@<14.0.6": "^14.0.6",
+    "tar@<8.0.2": "^8.0.2",
+    "minimatch@>=7 <11.0.8": "^11.0.8",
+    "semver@>=7 <7.8.6": "^7.8.6",
+    "app-builder-lib": {
+      "tar": "^8.0.2"
+    },
+    "node-gyp": {
+      "tar": "^8.0.2"
+    }
   }
 }

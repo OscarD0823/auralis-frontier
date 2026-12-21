@@ -1,6 +1,6 @@
 appId: com.oscard.auralis.frontier
 productName: Auralis Frontier
-electronVersion: 44.7.0
+electronVersion: 44.13.3
 directories:
   output: release
 files:
